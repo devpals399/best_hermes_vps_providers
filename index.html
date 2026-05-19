@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Compare managed and VPS options for hosting Hermes Agent — Nous Research's open-source AI agent. From budget managed hosts to DIY VPS setups, updated 2026."
+    />
+    <title>Best Hermes Agent Hosting Providers (2026)</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        padding: 8px;
+        text-align: left;
+        border: 1px solid #ddd;
+      }
+      th {
+        background-color: #f5f5f5;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="readme"></div>
+    <script>
+      const renderer = new marked.Renderer();
+      renderer.link = function ({ href, title, text, tokens }) {
+        const [firstToken] = tokens;
+        const content =
+          firstToken.type === "image"
+            ? `<img src="${firstToken.href}" alt="${firstToken.text}" />`
+            : text;
+        return `<a target="_blank" rel="noopener noreferrer" href="${href}"${
+          title ? ` title="${title}"` : ""
+        }>${content}</a>`;
+      };
+      marked.setOptions({ renderer });
+      fetch("README.md")
+        .then((response) => response.text())
+        .then((markdown) => {
+          document.getElementById("readme").innerHTML = marked.parse(markdown);
+        })
+        .catch((error) => console.error(error));
+    </script>
+  </body>
+</html>
