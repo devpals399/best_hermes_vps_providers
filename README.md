@@ -10,6 +10,7 @@ Sorted by starting price. All support BYOK unless noted. Prices are approximate;
 
 | Provider | Type | Starting Price | Key Features | Best For |
 |----------|------|----------------|--------------|----------|
+| [Pinata](https://pinata.cloud/) | Fully managed | Free (Picnic $20/mo, Fiesta $100/mo) | Hermes-specific managed runtime, BYOK, workspace/team support (up to 5 members, 3 agents on Fiesta), free tier with 2 hrs total agent runtime | Free trial of a managed Hermes runtime; teams wanting multi-agent workspaces |
 | [PrimeClaws](https://primeclaws.com/) | Managed VPS | $2.99/mo | Docker or full Linux VPS, web dashboard, browser terminal, limited-time 100 free GPT-5.4 requests/day | Power users wanting managed flexibility with VPS-level control |
 | [Agent37](https://agent37.com/) | Fully managed | $3.99/mo | Browser terminal, file browser, live desktop view, BYOK, ~60s deploy | Budget users wanting zero-setup managed hosting |
 | [CageBox](https://cagebox.dev/) | Managed | Free (closed alpha) | Hermes or OpenClaw runtime, microVM isolation, Telegram/Discord; invite-only | Testers — no billing during alpha, BYOK |
@@ -18,6 +19,7 @@ Sorted by starting price. All support BYOK unless noted. Prices are approximate;
 
 ### Notes on managed hosting
 
+- **Pinata** is the only managed option with an open free tier (2 hrs of agent runtime, 1 agent, 1 workspace member). Picnic ($20/mo) unlocks unlimited runtime and 3 workspace members; Fiesta ($100/mo) bumps that to 3 agents and 5 members — making it the most team-friendly option on this list.
 - **PrimeClaws** stands out for flexibility: the only provider offering a choice between a Docker container or a full Linux VPS, plus a dashboard, browser terminal, and a limited-time bundle of free GPT-5.4 requests — all starting at $2.99/mo.
 - **Agent37** is the cheapest fully managed SaaS option. Containerized — less full root access than a VPS.
 - **xCloud** and **FlyHermes** are the most hands-off. FlyHermes includes LLM usage in-plan but is the most expensive long-term.
@@ -43,10 +45,11 @@ These are standard VPS hosts — **no bundled AI**, and you bring your own API k
 |------|------|
 | Best value managed | [PrimeClaws](https://primeclaws.com/) ($2.99/mo — VPS + free GPT-5.4) |
 | Cheapest fully managed SaaS | [Agent37](https://agent37.com/) ($3.99/mo) |
+| Best for teams / multi-agent | [Pinata](https://pinata.cloud/) (Fiesta $100/mo — 3 agents, 5 workspace members) |
 | Easiest one-click self-host | [Hostinger](https://www.hostinger.com/vps-hosting) (Docker template + tutorials) |
 | Best value VPS | [Hetzner](https://www.hetzner.com/cloud/) or [Contabo](https://contabo.com/) |
 | Fully hands-off | [xCloud](https://xcloud.host/), [FlyHermes](https://cloud.flyhermes.ai/) |
-| Free / low-risk experiment | Oracle Free Tier (with PAYG caps and frequent backups) or a cheap VPS trial |
+| Free / low-risk experiment | [Pinata](https://pinata.cloud/) free tier (2 hrs runtime), Oracle Free Tier (with PAYG caps), or a cheap VPS trial |
 
 ## What Is Hermes Agent?
 
