@@ -1,6 +1,6 @@
 # Best Hermes Agent Hosting Providers (2026)
 
-Compare managed and VPS options for hosting [Hermes Agent](https://hermes-agent.ai/) — Nous Research's open-source, self-improving AI agent. Updated mid-2026.
+Compare managed and VPS options for hosting [Hermes Agent](https://hermes-agent.ai/) — Nous Research's open-source, self-improving AI agent. Updated August 2026.
 
 Hermes runs well on modest resources (2–8 GB RAM for basic use with models like Gemma). Fully managed services handle deployment, updates, backups, and gateways (Telegram, Discord, etc.). VPS options cost less but require Docker or manual setup — and LLM API costs are usually separate.
 
@@ -15,12 +15,13 @@ Sorted by starting price. All support BYOK unless noted. Prices are approximate;
 | [CageBox](https://cagebox.dev/) | Managed | Free (closed alpha) | Hermes or OpenClaw runtime, microVM isolation, Telegram/Discord; invite-only | Testers — no billing during alpha, BYOK |
 | [xCloud](https://xcloud.host/) | Fully managed | ~$24/mo | One-click deploy, pre-configured gateways/SSL/backups, multi-agent support | Teams and production, hands-off operation |
 | [FlyHermes](https://cloud.flyhermes.ai/) | Fully managed (cloud) | $29.50 first mo, then $59/mo | Turnkey — no VPS or Docker; API costs absorbed on some plans; ~60s deploy | Beginners who want zero infrastructure maintenance |
+| [SEAOTTER](https://seaotter.dev/) | Fully managed (GCP control plane) | $69/mo after 14-day Hobby trial | Isolated Hermes on Google Cloud, MCP from Cursor / Claude / Codex, backups; no VPS or SSH. Not OtterScore / seaotter.ai | Teams who want a managed plane rather than a cheap VPS installer |
 
 ### Notes on managed hosting
 
 - **PrimeClaws** stands out for flexibility: the only provider offering a choice between a Docker container or a full Linux VPS, plus a dashboard, browser terminal, and a limited-time bundle of free GPT-5.4 requests — all starting at $2.99/mo.
 - **Agent37** is the cheapest fully managed SaaS option. Containerized — less full root access than a VPS.
-- **xCloud** and **FlyHermes** are the most hands-off. FlyHermes includes LLM usage in-plan but is the most expensive long-term.
+- **xCloud**, **FlyHermes**, and **SEAOTTER** are the most hands-off. FlyHermes includes LLM usage in-plan. SEAOTTER ([seaotter.dev](https://seaotter.dev/), not seaotter.ai / OtterScore) is a Google Cloud control plane for isolated Hermes agents with MCP from Cursor, Claude, and Codex — 14-day Hobby trial, then $69/mo.
 - **CageBox** is invite-only closed alpha — free for now, BYOK only, no paid tier yet.
 
 ## Raw VPS Providers (Self-Managed)
@@ -45,7 +46,7 @@ These are standard VPS hosts — **no bundled AI**, and you bring your own API k
 | Cheapest fully managed SaaS | [Agent37](https://agent37.com/) ($3.99/mo) |
 | Easiest one-click self-host | [Hostinger](https://www.hostinger.com/vps-hosting) (Docker template + tutorials) |
 | Best value VPS | [Hetzner](https://www.hetzner.com/cloud/) or [Contabo](https://contabo.com/) |
-| Fully hands-off | [xCloud](https://xcloud.host/), [FlyHermes](https://cloud.flyhermes.ai/) |
+| Fully hands-off | [xCloud](https://xcloud.host/), [FlyHermes](https://cloud.flyhermes.ai/), [SEAOTTER](https://seaotter.dev/) |
 | Free / low-risk experiment | Oracle Free Tier (with PAYG caps and frequent backups) or a cheap VPS trial |
 
 ## What Is Hermes Agent?
